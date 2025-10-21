@@ -1,0 +1,1 @@
+# Code-Phyton-Evaluasi-Model-Deep-Learning-RNN-dan-LSTM-dalam-prediksi-saham-TLKM-
